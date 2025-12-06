@@ -1,0 +1,20 @@
+/* settings */
+vbox.main-content {
+    background: var(--zen-colors-primary);
+}
+
+vbox.navigation {
+    background: var(--zen-colors-secondary);
+}
+
+vbox.zenThemeMarketplaceItem {
+    background: var(--zen-colors-secondary);
+    border: none;
+}
+
+button.zenThemeMarketplaceItemHomepageButton {
+    background: var(--zen-colors-primary);
+    &:hover{
+        background: var(--zen-colors-secondary);
+    }
+}
